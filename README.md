@@ -4,7 +4,7 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-green?logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?logo=numpy&logoColor=white)
 
-Bu depo, **IYCTECH Görüntü İşleme Kursu** kapsamında Python, OpenCV ve NumPy kullanarak geliştirdiğim ders uygulamalarını içermektedir.
+Bu depo, **IYCTECH Görüntü İşleme Workshopu** kapsamında Python, OpenCV ve NumPy kullanarak geliştirdiğim ders uygulamalarını içermektedir.
 
 ## Ders İçerikleri
 
